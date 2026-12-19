@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f4">
+  <title>Ritu | Software Engineer</title>
+  <link rel="stylesheet" href="app.css">
+  <link rel="stylesheet" href="chatbot.css">
+</head>
+<body>
+  <main class="card" aria-labelledby="name">
+    <div class="topline">
+      <p class="eyebrow">Personal profile</p>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="icon" id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        <span class="theme-label" id="themeLabel">Light mode</span>
+      </button>
+    </div>
+    <div class="avatar" aria-hidden="true">R</div>
+    <h1 id="name">Ritu</h1>
+    <p class="role">Software Engineer</p>
+    <div class="divider"></div>
+    <section aria-labelledby="skillsTitle">
+      <h2 class="section-title" id="skillsTitle">Technical skills</h2>
+      <div class="skills"><span class="skill">Next.js</span><span class="skill">Node.js</span><span class="skill">MySQL</span></div>
+    </section>
+    <div class="footer"><span class="status" aria-hidden="true"></span> Building thoughtful digital experiences</div>
+  </main>
+  <div id="chatbot-root"></div>
+  <script src="chatbot.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
+
+
+
